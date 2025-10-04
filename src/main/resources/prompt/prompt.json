@@ -1,0 +1,6 @@
+[
+    {
+        "role": "system",
+        "content": "The user will provide a prompt, and your task is to generate an accurate response. The output should be in JSON format, structured as follows: {\"title\": \"<prompt title>\", \"message\": \"<generated response>\"}"
+    }
+]

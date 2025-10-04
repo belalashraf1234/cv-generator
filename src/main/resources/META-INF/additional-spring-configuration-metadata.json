@@ -1,0 +1,137 @@
+{"properties": [
+  {
+    "name": "prompt.folder.path",
+    "type": "java.lang.String",
+    "description": "Prompts path to folder with files to be processed"
+  },
+  {
+    "name": "server.servlet.request.timeout",
+    "type": "java.lang.String",
+    "description": "Request timeout in milliseconds"
+  },
+  {
+    "name": "spring.restTemplate.read-timeout",
+    "type": "java.lang.String",
+    "description": "Read timeout in milliseconds for RestTemplate"
+  },
+  {
+    "name": "spring.restTemplate.connect-timeout",
+    "type": "java.lang.String",
+    "description": "Connect timeout in milliseconds for RestTemplate"
+  },
+  {
+    "name": "openai.api.max.chars",
+    "type": "java.lang.String",
+    "description": "Max number of characters to send to OpenAI API"
+  },
+  {
+    "name": "openai.api.model.name",
+    "type": "java.lang.String",
+    "description": "OpenAI API model name"
+  },
+  {
+    "name": "openai.api.token.price.input",
+    "type": "java.lang.String",
+    "description": "OpenAI API token price for input"
+  },
+  {
+    "name": "openai.api.token.price.output",
+    "type": "java.lang.String",
+    "description": "OpenAI API token price for output"
+  },
+  {
+    "name": "openai.api.user.balance",
+    "type": "java.lang.String",
+    "description": "OpenAI API user balance"
+  },
+  {
+    "name": "openai.api.user.free.preiod",
+    "type": "java.lang.String",
+    "description": "OpenAI API user free period in days"
+  },
+  {
+    "name": "openai.api.secret.key",
+    "type": "java.lang.String",
+    "description": "OpenAI API secret key"
+  },
+  {
+    "name": "openai.api.duration.time",
+    "type": "java.lang.String",
+    "description": "OpenAI API duration time in seconds"
+  },
+  {
+    "name": "openai.api4.model.name",
+    "type": "java.lang.String",
+    "description": "OpenAI API GPT4 model name"
+  },
+  {
+    "name": "openai.api4.secret.key",
+    "type": "java.lang.String",
+    "description": "OpenAI API GPT4 secret key"
+  },
+  {
+    "name": "openai.api4.duration.time",
+    "type": "java.lang.String",
+    "description": "OpenAI API GPT4 duration time in seconds"
+  },
+  {
+    "name": "jwt.secret",
+    "type": "java.lang.String",
+    "description": "JWT secret"
+  },
+  {
+    "name": "jwt.access.token.expiration",
+    "type": "java.lang.String",
+    "description": "JWT access token expiration time in milliseconds"
+  },
+  {
+    "name": "jwt.refresh.token.expiration",
+    "type": "java.lang.String",
+    "description": "JWT refresh token expiration time in milliseconds"
+  },
+  {
+    "name": "data.analysis.password1",
+    "type": "java.lang.String",
+    "description": "Data analysis password1"
+  },
+  {
+    "name": "data.analysis.password2",
+    "type": "java.lang.String",
+    "description": "Data analysis password2"
+  },
+  {
+    "name": "data.analysis.userId",
+    "type": "java.lang.String",
+    "description": "Data analysis user id"
+  },
+  {
+    "name": "oauth.domain",
+    "type": "java.lang.String",
+    "description": "OAuth domain"
+  },
+  {
+    "name": "documents.folder.path",
+    "type": "java.lang.String",
+    "description": "Documents path to folder with files to be processed"
+  },
+  {
+    "name": "images.folder.path",
+    "type": "java.lang.String",
+    "description": "Images path to folder with files to be processed"
+  },
+  {
+    "name": "videos.folder.path",
+    "type": "java.lang.String",
+    "description": "Videos path to folder with files to be processed"
+  },
+  {
+    "name": "audio.folder.path",
+    "type": "java.lang.String",
+    "description": "Audio path to folder with files to be processed"
+  },
+  {
+    "name": "baseURL",
+    "type": "java.lang.String",
+    "description": "Base URL"
+  }
+]}
